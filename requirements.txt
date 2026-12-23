@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+matplotlib-inline
+gensim>=4.4
+statsmodels
+wordcloud
+pymorphy3
+pymorphy3-dicts-ru
+requests
+beautifulsoup4
+jupyterlab
+ipykernel
+streamlit>=1.69.0
